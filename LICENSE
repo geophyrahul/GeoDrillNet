@@ -1,21 +1,27 @@
-MIT License
+Copyright (c) 2026 Rahul Sharma. All Rights Reserved.
 
-Copyright (c) 2026 Rahul Sharma
+PROPRIETARY LICENSE - NO PERMISSION GRANTED
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This software, source code, data, documentation, and all associated files
+(the "Work") are the exclusive property of Rahul Sharma ("the Owner").
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+No license or permission of any kind is granted. Without the prior written
+permission of the Owner, you may NOT:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+  1. use, run, or execute the Work, in whole or in part;
+  2. copy, reproduce, or download the Work except as technically required to
+     view it on the hosting platform;
+  3. modify, adapt, translate, or create derivative works from the Work;
+  4. distribute, publish, sublicense, sell, lease, or otherwise make the Work
+     available to any third party;
+  5. use the Work, or any part of it, for research, commercial, or
+     training purposes, including training machine-learning models.
+
+Any unauthorized use is a violation of the Owner's rights and may result in
+legal action.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. THE OWNER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM THE WORK.
+
+For permission requests, contact the Owner via GitHub: @geophyrahul
